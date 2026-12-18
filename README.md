@@ -1,14 +1,15 @@
 # Ivan Alexandrov
 
-I'm an AI product & frontend engineer. I build web products in React and Next.js for clients, and
-my own agent tooling for Claude Code. I work remotely from Chișinău, Moldova.
+I'm an AI product engineer and full-stack TypeScript developer. I build web products in React and
+Next.js for clients, and my own agent tooling for Claude Code. I work remotely from Chișinău, Moldova.
 
 ### `$ ls ~/projects`
 
 - **An agent harness** (private): how I ship software with Claude Code, where an orchestrator leads
   an architect, a tester, an implementer, a designer and a fresh verifier, and no agent checks its own work.
-- **tg-flow** (private): lets my studio work with those agents from a Telegram chat, where the chat
-  agent has no shell and files each request through an MCP server I wrote.
+- **tg-flow** (private): a Telegram ↔ Claude Code ↔ GitHub bridge on an MCP server I wrote, made for a
+  client or a teammate away from the repository, where a chat agent with a few typed tools and no shell
+  files roadmap steps and reports on their pull requests.
 - **A lead-research tool** (private): ranks the job posts that reach me and finds the real vacancy
   behind a thin one; the model only copies facts and code computes the score, so a post always
   scores the same.
@@ -30,7 +31,7 @@ my own agent tooling for Claude Code. I work remotely from Chișinău, Moldova.
 
 Earlier, I led React Native teams and shipped consumer apps for KFC, Papa John's and a football club.
 
-**Stack:** Claude Code, MCP, Python · TypeScript, React, Next.js, React Native · Node.js, NestJS,
+**Stack:** Claude Code, MCP, Python · TypeScript, React, Next.js, React Native · Node.js, Prisma,
 PostgreSQL · Playwright
 
 ### `$ ping`
